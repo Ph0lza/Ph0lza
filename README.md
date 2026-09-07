@@ -1,7 +1,7 @@
 # 👋 Hi there
 
 ## 💫 About Me
-- 🔭 I’m currently working on a **Roblox game**
+- 🔭 I’m currently working on **Trying to get a job**
 - 🌱 I’m currently learning **Lua**
 - ⚡ Fun fact: I know **4 languages**
   - 🇵🇹 Portuguese
@@ -9,7 +9,6 @@
   - 🇷🇺 Russian
   - 🇬🇧 English
 - 📚 Currently learning
-  - 🇨🇳 Mandarin
   - 🇩🇪 German
 
 ---
